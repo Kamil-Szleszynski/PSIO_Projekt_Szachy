@@ -1,0 +1,23 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="absl-py" />
+          <option value="cffi" />
+          <option value="contourpy" />
+          <option value="cycler" />
+          <option value="kivy" />
+          <option value="matplotlib" />
+          <option value="mediapipe" />
+          <option value="opencv-contrib-python" />
+          <option value="opencv-python" />
+          <option value="python-dateutil" />
+          <option value="pyttsx3" />
+          <option value="sounddevice" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
